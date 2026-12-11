@@ -1,5 +1,8 @@
 # ASLNS Â· ASCII Code Art
 
+[![Support / Tip](https://img.shields.io/badge/Support%20/%20Tip-Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/amsoulness)
+
+
 ASLNS is a creative coding artist who writes artworks in Python.
 Every piece is drawn only with letters, numbers and symbols.
 
@@ -94,3 +97,8 @@ pause/resume, R to restart, S to save a screenshot, or Esc to close.
 
 All 20 works have three freshly rendered full-canvas screenshots and a looping
 preview. See [preview generation and verification](PREVIEWS.md).
+
+
+## Support Development
+
+If you find this project useful, you can [support its development](https://buymeacoffee.com/amsoulness). Thanks for visiting!
