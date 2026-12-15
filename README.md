@@ -1,6 +1,6 @@
 # ASLNS Â· ASCII Code Art
 
-[![Support / Tip](https://img.shields.io/badge/Support%20/%20Tip-Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/amsoulness)
+[![Support / Tip](https://img.shields.io/badge/Support%20/%20Tip-Buy%20Me%20a%20Shake-FFDD00)](https://www.aslns.online/buymeashake)
 
 
 ASLNS is a creative coding artist who writes artworks in Python.
@@ -101,4 +101,4 @@ preview. See [preview generation and verification](PREVIEWS.md).
 
 ## Support Development
 
-If you find this project useful, you can [support its development](https://buymeacoffee.com/amsoulness). Thanks for visiting!
+If you find this project useful, you can [support its development](https://www.aslns.online/buymeashake). Thanks for visiting!
